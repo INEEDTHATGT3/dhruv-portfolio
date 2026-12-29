@@ -1,5 +1,16 @@
 [
   {
+    "name": "dhruv-portfolio",
+    "description": "Self-updating portfolio: Next.js 16, LaTeX résumé → JSON sync, live GitHub feed (ISR), hardware-aware React Three Fiber turbo.",
+    "url": "https://github.com/INEEDTHATGT3/dhruv-portfolio",
+    "homepage": "https://sambhavjaiswalportfolio.vercel.app",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushedAt": "2026-12-28T08:41:43Z",
+    "fork": false,
+    "archived": false
+  },
+  {
     "name": "day-warden",
     "description": "A day planner you can edit in a few taps: works offline, syncs phone and PC, and fills a Google Calendar.",
     "url": "https://github.com/INEEDTHATGT3/day-warden",
@@ -7,17 +18,6 @@
     "language": "JavaScript",
     "stars": 0,
     "pushedAt": "2026-12-28T05:10:37Z",
-    "fork": false,
-    "archived": false
-  },
-  {
-    "name": "dhruv-portfolio",
-    "description": "Self-updating portfolio: Next.js 16, LaTeX résumé → JSON sync, live GitHub feed (ISR), hardware-aware React Three Fiber turbo.",
-    "url": "https://github.com/INEEDTHATGT3/dhruv-portfolio",
-    "homepage": "https://sambhavjaiswalportfolio.vercel.app",
-    "language": "TypeScript",
-    "stars": 0,
-    "pushedAt": "2026-12-28T00:40:30Z",
     "fork": false,
     "archived": false
   },
