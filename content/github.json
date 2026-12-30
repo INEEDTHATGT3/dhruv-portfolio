@@ -1,12 +1,23 @@
 [
   {
+    "name": "dsa-lms",
+    "description": "Self-paced DSA curriculum as a React SPA - 19 modules x 4 difficulty tiers (76 lessons), spaced-repetition review, timed drills, and progress analytics, all client-side.",
+    "url": "https://github.com/INEEDTHATGT3/dsa-lms",
+    "homepage": "https://ineedthatgt3.github.io/dsa-lms/",
+    "language": "JavaScript",
+    "stars": 0,
+    "pushedAt": "2026-12-30T00:23:42Z",
+    "fork": false,
+    "archived": false
+  },
+  {
     "name": "dhruv-portfolio",
     "description": "Self-updating portfolio: Next.js 16, LaTeX résumé → JSON sync, live GitHub feed (ISR), hardware-aware React Three Fiber turbo.",
     "url": "https://github.com/INEEDTHATGT3/dhruv-portfolio",
     "homepage": "https://sambhavjaiswalportfolio.vercel.app",
     "language": "TypeScript",
     "stars": 0,
-    "pushedAt": "2026-12-28T08:41:43Z",
+    "pushedAt": "2026-12-29T08:44:04Z",
     "fork": false,
     "archived": false
   },
@@ -18,17 +29,6 @@
     "language": "JavaScript",
     "stars": 0,
     "pushedAt": "2026-12-28T05:10:37Z",
-    "fork": false,
-    "archived": false
-  },
-  {
-    "name": "dsa-lms",
-    "description": "Self-paced DSA curriculum as a React SPA - 19 modules x 4 difficulty tiers (76 lessons), spaced-repetition review, timed drills, and progress analytics, all client-side.",
-    "url": "https://github.com/INEEDTHATGT3/dsa-lms",
-    "homepage": "https://ineedthatgt3.github.io/dsa-lms/",
-    "language": "JavaScript",
-    "stars": 0,
-    "pushedAt": "2026-12-23T00:23:37Z",
     "fork": false,
     "archived": false
   },
